@@ -45,7 +45,7 @@ Since this plugin started as a project for my own personal use, there are featur
 	- It depends on the feasibility of implementation.
 	- The [Map View](https://obsidian.md/plugins?id=obsidian-map-view) plugin can also be used as an alternative for this.
 - The ability to lock and encrypt your vault.
-	- For those features, I suggest plugins from the [Obsidian Marketplace](https://obsidian.md/plugins?search=password) like [Protected Note](https://obsidian.md/plugins?id=protected-note), [Password Protection](https://obsidian.md/plugins?id=password-protection),[^1] or [Lock Screen](https://obsidian.md/plugins?id=obsidian-lock-screen-plugin).[^1]
+	- For those features, I suggest [password](https://obsidian.md/plugins?search=password) or [encryption plugins](https://obsidian.md/plugins?search=encrypt) from the Obsidian Marketplace like [Protected Note](https://obsidian.md/plugins?id=protected-note), [Password Protection](https://obsidian.md/plugins?id=password-protection), or [Lock Screen](https://obsidian.md/plugins?id=obsidian-lock-screen-plugin).
 	- If you sync your vault, [Remotely Save](https://obsidian.md/plugins?id=remotely-save) has an option to encrypt your files on the remote location. The files on your local computer will not be encrypted though.
 
 Feel free to create an [issue](https://github.com/Erallie/diarian/issues) if you'd like me to include any of these features!
